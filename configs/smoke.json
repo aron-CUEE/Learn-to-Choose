@@ -1,0 +1,21 @@
+{
+  "seed": 78231,
+  "budgets": [768, 1024],
+  "checkpoint": 128,
+  "pilot_block": 128,
+  "train_seeds": 2,
+  "validation_seeds": 1,
+  "ranking_seeds": 1,
+  "scoring_seeds": 2,
+  "evaluation_episodes": 3,
+  "alpha_grid": [0.08, 0.2, 0.45],
+  "epsilon": 0.15,
+  "gamma": 0.99,
+  "ridge_grid": [0.1, 1.0, 10.0],
+  "bandit_epsilon": 0.3,
+  "sequential_passes": 1,
+  "bootstrap_reps": 100,
+  "target": 0.8,
+  "near_best": 0.05,
+  "time_penalty": 0.025
+}
